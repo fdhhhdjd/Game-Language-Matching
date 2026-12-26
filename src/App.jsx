@@ -177,7 +177,7 @@ const Game = () => {
       <footer>
         Created by{" "}
         <a
-          href="https://profile-forme.com"
+          href="https://codewebkhongkho.com"
           target="_blank"
           rel="noreferrer noopener"
         >
